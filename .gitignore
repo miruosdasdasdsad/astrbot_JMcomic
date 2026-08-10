@@ -1,0 +1,17 @@
+# 敏感凭证
+cookies.txt
+
+# 下载内容
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db

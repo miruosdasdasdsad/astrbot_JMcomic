@@ -1,0 +1,5 @@
+name: jmcomic_bot
+author: AstrBot User
+desc: 禁漫天堂下载插件，通过 /JM 车号 命令下载本子并发送 PDF
+version: 1.0.0
+repo: https://github.com/example/astrbot_plugin_jmcomic_bot
